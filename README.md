@@ -1,7 +1,4 @@
 - 👋 Hi, I’m @Anirudh4767
-- 👀 I’m interested in becoming a competitive coder.
-- 🌱 I’m currently learning python and c.
-- 💞️ I’m looking to collaborate on different coding styles.
 - 📫 How to reach me : anirudhakam@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: Do you come here often....
